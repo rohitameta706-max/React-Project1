@@ -1,0 +1,129 @@
+.arrow-icon {
+    width: 40px;
+    border-radius: 50%;
+}
+.play-icon {
+    width: 40px;
+    height: 40px;   /* keeps it perfectly sized */
+    cursor: pointer;
+    border-radius: 50%;
+}
+.hero{
+    margin: 0 80px;
+    margin-top: 270px;
+
+}
+.hero-text{
+    color: #fff;
+    font-size: 110px;
+    font-weight: 500;
+    line-height: 130px;
+}
+.hero-explore{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: fit-content;
+    margin-top: 70px;
+    padding: 5px 8px;
+    padding-left: 30px;
+    border-radius: 60px;
+    background-color: white;
+    cursor: pointer;
+}
+.hero-explore p{
+    color: #292929;
+    font-size: 20px;
+    font-weight: 500;
+}
+.hero-dot-play{
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+}
+.hero-dots{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+.hero-dot{
+    width: 15px;
+    height: 15px;
+    background-color: #fff;
+    border-radius: 7.5px;
+    cursor: pointer;
+}
+.hero-dot.orange{
+    background-color: orangered;
+}
+.hero-play{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.hero-play p{
+    color: white;
+    font-size: 19px;
+}
+
+/*  iPhone 15 & Mobile Screens */
+@media (max-width: 480px) {
+
+    .hero {
+        margin: 0 20px;
+        margin-top: 140px;
+    }
+
+    .hero-text {
+        font-size: 42px;
+        line-height: 50px;
+        font-weight: 300;
+    }
+
+    .hero-explore {
+        gap: 20px;
+        margin-top: 40px;
+        padding: 4px 6px;
+        padding-left: 18px;
+        font-weight: 300;
+    }
+
+    .hero-explore p {
+        font-size: 14px;
+        font-size: 300;
+    }
+
+    .arrow-icon {
+        width: 28px;
+    }
+
+    .hero-dot-play {
+        margin-top: 60px;
+        flex-direction: column;
+        gap: 30px;
+        align-items: flex-start;
+    }
+
+    .hero-dots {
+        gap: 14px;
+    }
+
+    .hero-dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .hero-play {
+        gap: 15px;
+    }
+
+    .hero-play p {
+        font-size: 14px;
+    }
+
+    .play-icon {
+        width: 28px;
+        height: 28px;
+    }
+}
